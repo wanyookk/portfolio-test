@@ -26,5 +26,6 @@ const works = [
   {type:'video', title:'Встреча со львом', description:'Видео о встрече со львом.', src:'works/work-13.mp4', cover:'works/cover-13.jpg'},
   {type:'video', title:'История агроинженера', description:'Образовательный мультфильм для детей о развитии сельского хозяйства и профессии агроинженера.', src:'works/work-27.mp4', cover:'works/cover-27.jpg'},
   {type:'video', categories:['advertising'], title:'Новогодние корпоративы в Seazone', description:'Новогодняя видеоафиша для Seazone с приглашением на корпоративы и информацией о бронировании.', src:'works/work-28.mp4', cover:'works/cover-28.jpg'},
+  {type:'video', categories:['advertising'], title:'Свет, звук, сцена — Mugenov', description:'Реклама технического обеспечения мероприятий компанией Mugenov: сцена, свет, звук и экран.', src:'works/work-30.mp4', cover:'works/cover-30.jpg'},
   {type:'video', categories:['advertising'], title:'G11 GUER', description:'Рекламный ролик одежды бренда G11 GUER.', src:'works/work-29.mp4', cover:'works/cover-29.jpg'}
 ];
