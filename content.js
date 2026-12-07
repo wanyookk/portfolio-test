@@ -1,5 +1,6 @@
 // Работы расположены в порядке показа на сайте.
 const works = [
+  {type:'video', title:'Собеседование в консульстве', description:'Пример реалистичного AI-видео с людьми: ситуативная сцена интервью с консулом.', src:'works/work-31.mp4', cover:'works/cover-31.jpg'},
   {type:'video', categories:['advertising'], title:'Свет, звук, сцена — Mugenov', description:'Реклама технического обеспечения мероприятий компанией Mugenov: сцена, свет, звук и экран.', src:'works/work-30.mp4', cover:'works/cover-30.jpg'},
   {type:'video', categories:['advertising'], title:'G11 GUER', description:'Рекламный ролик одежды бренда G11 GUER.', src:'works/work-29.mp4', cover:'works/cover-29.jpg'},
   {type:'video', categories:['advertising'], title:"Bruler d'Amour", description:"Рекламный ролик Bruler d'Amour.", src:'works/work-17.mp4', cover:'works/cover-17.jpg'},
